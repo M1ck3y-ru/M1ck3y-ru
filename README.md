@@ -24,7 +24,7 @@
 
   [+] Rôle      : Étudiant en cybersécurité
   [+] Focus     : Pentest · Red Team · Blue Team · Durcissement des systèmes
-  [+] Terrain   : Labs, CTF, projets d'équipe
+  [+] Terrain   : Labs, CTF, projets en équipe
   [+] Devise    : "Break it. Understand it. Secure it."
 ```
 
@@ -115,10 +115,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=M1ck3y-ru&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=ff0055&text_color=c9d1d9&ring_color=00ff9c&include_all_commits=true&count_private=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M1ck3y-ru&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9&langs_count=6"/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=M1ck3y-ru&bg_color=0d1117&color=00ff9c&line=ff0055&point=ffffff&area=true&area_color=00ff9c&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=M1ck3y-ru&hide_border=true&background=0d1117&ring=00ff9c&fire=ff0055&currStreakLabel=00ff9c&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6b7686&stroke=1f2937&date_format=j%20M%5B%20Y%5D" alt="streak"/>
 
 </div>
 
